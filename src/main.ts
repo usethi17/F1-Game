@@ -10,7 +10,12 @@ import { loadDaily, saveDaily, type DailyRecord, type KeyValue } from './storage
 import { CHECKPOINTS, TrackView } from './track-view.ts';
 import type { Prompt, Tier } from './types.ts';
 
-const bank = (bankJson as { prompts: Prompt[] }).prompts;
+// Daily questions have many valid answers. Single-answer questions stay in the bank but are not served.
+const DAILY_TYPES: Prompt['type'][] = [
+  'race_winner_2026', 'pole_2026', 'podium_2026', 'sprint_winner_2026', 'sprint_pole_2026',
+  'constructor_champions', 'multi_title_driver', 'standings_2026_top10',
+];
+const bank = ((bankJson as { prompts: Prompt[] }).prompts).filter((p) => DAILY_TYPES.includes(p.type));
 const kv: KeyValue = window.localStorage;
 const app = document.getElementById('app')!;
 const $ = (id: string) => document.getElementById(id)!;

@@ -160,7 +160,7 @@ for (const c of champs) {
   });
 }
 
-for (const t of [2, 3, 5]) {
+for (const t of [1, 2, 3, 5]) {
   const answers: Answer[] = [...driverTitles.entries()]
     .filter(([, n]) => n >= t)
     .map(([name, n]) => ({
@@ -247,6 +247,69 @@ const rule = (id: string, text: string, area: string, unit: string, extra: strin
 rule('rule_2027-race-distance', 'What is the 2027 race distance in km?', 'Race distance', 'km');
 rule('rule_2027-ice-power', 'What is the maximum ICE power allowed in 2027, in kW?', 'ICE max power', 'kW');
 rule('rule_2027-testing-days', 'How many days of pre-season testing does 2027 allow?', 'Pre-season testing', 'days', ['four']);
+
+
+// ---- Multi-answer questions from the 2026 results (verified tables) ----
+// Many names are valid. Each name's tier depends on how often it happened, so rarer answers score more.
+const fullByLast = new Map<string, string>();
+for (const g of grid) fullByLast.set(normalize(g.name).split(' ').pop()!, g.name);
+const toFull = (cell: string): string => {
+  const n = stripNotes(clean(cell));
+  if (n.includes(' ')) return n;
+  const f = fullByLast.get(normalize(n));
+  if (!f) throw new Error(`cannot expand name: ${n}`);
+  return f;
+};
+const countTier = (n: number): Tier => (n <= 1 ? 3 : n <= 3 ? 2 : 1);
+
+function multiAnswer(id: string, type: Prompt['type'], text: string, source: string, names: string[]): void {
+  const counts = new Map<string, number>();
+  for (const n of names) counts.set(n, (counts.get(n) ?? 0) + 1);
+  prompts.push({
+    id,
+    type,
+    text,
+    single: false,
+    source,
+    answers: [...counts.entries()].map(([name, n]) => ({
+      key: normalize(name),
+      label: name,
+      aliases: driverAliases(name),
+      tier: countTier(n),
+    })),
+  });
+}
+
+const gp = table('Every Grand Prix of 2026').rows as Record<string, string>[];
+const gpSource = 'Every Grand Prix of 2026 table';
+multiAnswer('race_winner_2026', 'race_winner_2026', 'Name a driver who won a race in the 2026 season.', gpSource, gp.map((r) => toFull(r['Winner'])));
+multiAnswer('pole_2026', 'pole_2026', 'Name a driver who took pole position at a 2026 race.', gpSource, gp.map((r) => toFull(r['Pole'])));
+multiAnswer(
+  'podium_2026',
+  'podium_2026',
+  'Name a driver who finished on the podium at a 2026 race.',
+  gpSource,
+  gp.flatMap((r) => [toFull(r['Winner']), ...clean(r['Podium P2 / P3']).split(' / ').map(toFull)]),
+);
+const sprints = table('2026 Sprints').rows as Record<string, string>[];
+multiAnswer('sprint_winner_2026', 'sprint_winner_2026', 'Name a driver who won a sprint race in 2026.', '2026 Sprints table', sprints.map((r) => toFull(r['Sprint winner'])));
+multiAnswer('sprint_pole_2026', 'sprint_pole_2026', 'Name a driver who took sprint pole in 2026.', '2026 Sprints table', sprints.map((r) => toFull(r['Sprint pole'])));
+
+const ctorCounts = new Map<string, number>();
+for (const c of champs) if (c.ctor) ctorCounts.set(c.ctor, (ctorTitles.get(c.ctor) ?? 0));
+prompts.push({
+  id: 'constructor_champions',
+  type: 'constructor_champions',
+  text: "Name a team that has won the constructors' championship.",
+  single: false,
+  source: src,
+  answers: [...ctorTitles.entries()].map(([name, n]) => ({
+    key: normalize(name),
+    label: name,
+    aliases: [normalize(name)],
+    tier: titleTier(n),
+  })),
+});
 
 mkdirSync(dirname(outPath), { recursive: true });
 writeFileSync(outPath, JSON.stringify({ version: 1, source: kb.source, prompts }, null, 2), 'utf8');

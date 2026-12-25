@@ -47,3 +47,14 @@ test('title tiers', () => {
   assert.equal(titleTier(2), 2);
   assert.equal(titleTier(7), 1);
 });
+
+test('2026 race winners and poles come from the verified table, with rarer answers scoring more', () => {
+  const winners = byId('race_winner_2026').answers;
+  assert.equal(winners.length, 6);
+  assert.equal(winners.find((a) => a.label === 'Kimi Antonelli')?.tier, 1); // 10 wins, common
+  assert.equal(winners.find((a) => a.label === 'Lewis Hamilton')?.tier, 3); // 1 win, rare
+  const poles = byId('pole_2026').answers;
+  assert.equal(poles.length, 7);
+  assert.equal(poles.find((a) => a.label === 'Pierre Gasly')?.tier, 3); // first pole, rare
+  assert.equal(poles.find((a) => a.label === 'Kimi Antonelli')?.tier, 1); // 7 poles, common
+});

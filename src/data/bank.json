@@ -2556,6 +2556,334 @@
       ]
     },
     {
+      "id": "multi_title_driver-1",
+      "type": "multi_title_driver",
+      "text": "Name a driver who won the drivers' championship at least 1 times.",
+      "single": false,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "giuseppe farina",
+          "label": "Giuseppe Farina",
+          "aliases": [
+            "giuseppe farina",
+            "farina"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "juan manuel fangio",
+          "label": "Juan Manuel Fangio",
+          "aliases": [
+            "juan manuel fangio",
+            "fangio"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "alberto ascari",
+          "label": "Alberto Ascari",
+          "aliases": [
+            "alberto ascari",
+            "ascari"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "mike hawthorn",
+          "label": "Mike Hawthorn",
+          "aliases": [
+            "mike hawthorn",
+            "hawthorn"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "jack brabham",
+          "label": "Jack Brabham",
+          "aliases": [
+            "jack brabham",
+            "brabham"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "phil hill",
+          "label": "Phil Hill",
+          "aliases": [
+            "phil hill"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "graham hill",
+          "label": "Graham Hill",
+          "aliases": [
+            "graham hill"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "jim clark",
+          "label": "Jim Clark",
+          "aliases": [
+            "jim clark",
+            "clark"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "john surtees",
+          "label": "John Surtees",
+          "aliases": [
+            "john surtees",
+            "surtees"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "denny hulme",
+          "label": "Denny Hulme",
+          "aliases": [
+            "denny hulme",
+            "hulme"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "jackie stewart",
+          "label": "Jackie Stewart",
+          "aliases": [
+            "jackie stewart",
+            "stewart"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "jochen rindt",
+          "label": "Jochen Rindt",
+          "aliases": [
+            "jochen rindt",
+            "rindt"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "emerson fittipaldi",
+          "label": "Emerson Fittipaldi",
+          "aliases": [
+            "emerson fittipaldi",
+            "fittipaldi"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "niki lauda",
+          "label": "Niki Lauda",
+          "aliases": [
+            "niki lauda",
+            "lauda"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "james hunt",
+          "label": "James Hunt",
+          "aliases": [
+            "james hunt",
+            "hunt"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "mario andretti",
+          "label": "Mario Andretti",
+          "aliases": [
+            "mario andretti",
+            "andretti"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "jody scheckter",
+          "label": "Jody Scheckter",
+          "aliases": [
+            "jody scheckter",
+            "scheckter"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "alan jones",
+          "label": "Alan Jones",
+          "aliases": [
+            "alan jones",
+            "jones"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "nelson piquet",
+          "label": "Nelson Piquet",
+          "aliases": [
+            "nelson piquet",
+            "piquet"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "keke rosberg",
+          "label": "Keke Rosberg",
+          "aliases": [
+            "keke rosberg"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "alain prost",
+          "label": "Alain Prost",
+          "aliases": [
+            "alain prost",
+            "prost"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "ayrton senna",
+          "label": "Ayrton Senna",
+          "aliases": [
+            "ayrton senna",
+            "senna"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "nigel mansell",
+          "label": "Nigel Mansell",
+          "aliases": [
+            "nigel mansell",
+            "mansell"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "michael schumacher",
+          "label": "Michael Schumacher",
+          "aliases": [
+            "michael schumacher",
+            "schumacher"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "damon hill",
+          "label": "Damon Hill",
+          "aliases": [
+            "damon hill"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "jacques villeneuve",
+          "label": "Jacques Villeneuve",
+          "aliases": [
+            "jacques villeneuve",
+            "villeneuve"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "mika hakkinen",
+          "label": "Mika Häkkinen",
+          "aliases": [
+            "mika hakkinen",
+            "hakkinen"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "fernando alonso",
+          "label": "Fernando Alonso",
+          "aliases": [
+            "fernando alonso",
+            "alonso"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "kimi raikkonen",
+          "label": "Kimi Räikkönen",
+          "aliases": [
+            "kimi raikkonen",
+            "raikkonen"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "jenson button",
+          "label": "Jenson Button",
+          "aliases": [
+            "jenson button",
+            "button"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "sebastian vettel",
+          "label": "Sebastian Vettel",
+          "aliases": [
+            "sebastian vettel",
+            "vettel"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "nico rosberg",
+          "label": "Nico Rosberg",
+          "aliases": [
+            "nico rosberg"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "max verstappen",
+          "label": "Max Verstappen",
+          "aliases": [
+            "max verstappen",
+            "verstappen"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "lando norris",
+          "label": "Lando Norris",
+          "aliases": [
+            "lando norris",
+            "norris"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "kimi antonelli",
+          "label": "Kimi Antonelli",
+          "aliases": [
+            "kimi antonelli",
+            "antonelli"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
       "id": "multi_title_driver-2",
       "type": "multi_title_driver",
       "text": "Name a driver who won the drivers' championship at least 2 times.",
@@ -3535,6 +3863,441 @@
             "four"
           ],
           "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "race_winner_2026",
+      "type": "race_winner_2026",
+      "text": "Name a driver who won a race in the 2026 season.",
+      "single": false,
+      "source": "Every Grand Prix of 2026 table",
+      "answers": [
+        {
+          "key": "george russell",
+          "label": "George Russell",
+          "aliases": [
+            "george russell",
+            "russell"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "kimi antonelli",
+          "label": "Kimi Antonelli",
+          "aliases": [
+            "kimi antonelli",
+            "antonelli"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "charles leclerc",
+          "label": "Charles Leclerc",
+          "aliases": [
+            "charles leclerc",
+            "leclerc"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "lando norris",
+          "label": "Lando Norris",
+          "aliases": [
+            "lando norris",
+            "norris"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "max verstappen",
+          "label": "Max Verstappen",
+          "aliases": [
+            "max verstappen",
+            "verstappen"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "pole_2026",
+      "type": "pole_2026",
+      "text": "Name a driver who took pole position at a 2026 race.",
+      "single": false,
+      "source": "Every Grand Prix of 2026 table",
+      "answers": [
+        {
+          "key": "george russell",
+          "label": "George Russell",
+          "aliases": [
+            "george russell",
+            "russell"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "kimi antonelli",
+          "label": "Kimi Antonelli",
+          "aliases": [
+            "kimi antonelli",
+            "antonelli"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "lando norris",
+          "label": "Lando Norris",
+          "aliases": [
+            "lando norris",
+            "norris"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "pierre gasly",
+          "label": "Pierre Gasly",
+          "aliases": [
+            "pierre gasly",
+            "gasly"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "max verstappen",
+          "label": "Max Verstappen",
+          "aliases": [
+            "max verstappen",
+            "verstappen"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "isack hadjar",
+          "label": "Isack Hadjar",
+          "aliases": [
+            "isack hadjar",
+            "hadjar"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "podium_2026",
+      "type": "podium_2026",
+      "text": "Name a driver who finished on the podium at a 2026 race.",
+      "single": false,
+      "source": "Every Grand Prix of 2026 table",
+      "answers": [
+        {
+          "key": "george russell",
+          "label": "George Russell",
+          "aliases": [
+            "george russell",
+            "russell"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "kimi antonelli",
+          "label": "Kimi Antonelli",
+          "aliases": [
+            "kimi antonelli",
+            "antonelli"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "charles leclerc",
+          "label": "Charles Leclerc",
+          "aliases": [
+            "charles leclerc",
+            "leclerc"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "oscar piastri",
+          "label": "Oscar Piastri",
+          "aliases": [
+            "oscar piastri",
+            "piastri"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "lando norris",
+          "label": "Lando Norris",
+          "aliases": [
+            "lando norris",
+            "norris"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "max verstappen",
+          "label": "Max Verstappen",
+          "aliases": [
+            "max verstappen",
+            "verstappen"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "isack hadjar",
+          "label": "Isack Hadjar",
+          "aliases": [
+            "isack hadjar",
+            "hadjar"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "sprint_winner_2026",
+      "type": "sprint_winner_2026",
+      "text": "Name a driver who won a sprint race in 2026.",
+      "single": false,
+      "source": "2026 Sprints table",
+      "answers": [
+        {
+          "key": "george russell",
+          "label": "George Russell",
+          "aliases": [
+            "george russell",
+            "russell"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "lando norris",
+          "label": "Lando Norris",
+          "aliases": [
+            "lando norris",
+            "norris"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "kimi antonelli",
+          "label": "Kimi Antonelli",
+          "aliases": [
+            "kimi antonelli",
+            "antonelli"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "max verstappen",
+          "label": "Max Verstappen",
+          "aliases": [
+            "max verstappen",
+            "verstappen"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "sprint_pole_2026",
+      "type": "sprint_pole_2026",
+      "text": "Name a driver who took sprint pole in 2026.",
+      "single": false,
+      "source": "2026 Sprints table",
+      "answers": [
+        {
+          "key": "george russell",
+          "label": "George Russell",
+          "aliases": [
+            "george russell",
+            "russell"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "lando norris",
+          "label": "Lando Norris",
+          "aliases": [
+            "lando norris",
+            "norris"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "max verstappen",
+          "label": "Max Verstappen",
+          "aliases": [
+            "max verstappen",
+            "verstappen"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "constructor_champions",
+      "type": "constructor_champions",
+      "text": "Name a team that has won the constructors' championship.",
+      "single": false,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "vanwall",
+          "label": "Vanwall",
+          "aliases": [
+            "vanwall"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "cooper",
+          "label": "Cooper",
+          "aliases": [
+            "cooper"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "brm",
+          "label": "BRM",
+          "aliases": [
+            "brm"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "lotus",
+          "label": "Lotus",
+          "aliases": [
+            "lotus"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "brabham",
+          "label": "Brabham",
+          "aliases": [
+            "brabham"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "matra",
+          "label": "Matra",
+          "aliases": [
+            "matra"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "tyrrell",
+          "label": "Tyrrell",
+          "aliases": [
+            "tyrrell"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "mclaren",
+          "label": "McLaren",
+          "aliases": [
+            "mclaren"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "williams",
+          "label": "Williams",
+          "aliases": [
+            "williams"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "benetton",
+          "label": "Benetton",
+          "aliases": [
+            "benetton"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "renault",
+          "label": "Renault",
+          "aliases": [
+            "renault"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "brawn",
+          "label": "Brawn",
+          "aliases": [
+            "brawn"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "red bull",
+          "label": "Red Bull",
+          "aliases": [
+            "red bull"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "mercedes",
+          "label": "Mercedes",
+          "aliases": [
+            "mercedes"
+          ],
+          "tier": 1
         }
       ]
     }
