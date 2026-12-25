@@ -136,7 +136,17 @@ function renderQuestion(animate: boolean): void {
 }
 
 // Runs after a question is locked or times out. Car moves, then the next question or the results.
+// Points for one answer, in racing tier words. The total is shown too, but the matching answer is not.
+function describe(entry: Entry): string {
+  const total = game.entries.reduce((sum, e) => sum + e.points, 0);
+  if (entry.timedOut) return `Time up · total ${total}`;
+  if (entry.points === 0) return `+0 · total ${total}`;
+  const tier = entry.tier ? RARITY[entry.tier].label : '';
+  return `+${entry.points} ${tier} · total ${total}`;
+}
+
 async function finishQuestion(label: string): Promise<void> {
+  // The label shows points for this answer and the running total. Correct answers stay hidden until the end.
   busy = true;
   const input = $('guess') as HTMLInputElement;
   input.disabled = true;
@@ -165,7 +175,7 @@ $('guess-form').addEventListener('submit', (e) => {
   }
   if (res.status === 'locked' || res.status === 'timeout') {
     input.value = '';
-    void finishQuestion(res.status === 'timeout' ? 'Time up' : 'Answer locked');
+    void finishQuestion(describe(res.entry));
   }
 });
 
@@ -186,8 +196,8 @@ function tick(): void {
   timer.textContent = `${String(secs).padStart(2, '0')}s`;
   timer.classList.toggle('low', secs <= 5);
   if (game.remainingMs(now) === 0) {
-    game.expire(now);
-    void finishQuestion('Time up');
+    const entry = game.expire(now);
+    void finishQuestion(entry ? describe(entry) : 'Time up');
   }
 }
 
