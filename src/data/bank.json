@@ -1,0 +1,3542 @@
+{
+  "version": 1,
+  "source": "4b26d281-F1DB.md",
+  "prompts": [
+    {
+      "id": "champion_year-1950",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1950?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "giuseppe farina",
+          "label": "Giuseppe Farina",
+          "aliases": [
+            "giuseppe farina",
+            "farina"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1951",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1951?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "juan manuel fangio",
+          "label": "Juan Manuel Fangio",
+          "aliases": [
+            "juan manuel fangio",
+            "fangio"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1952",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1952?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "alberto ascari",
+          "label": "Alberto Ascari",
+          "aliases": [
+            "alberto ascari",
+            "ascari"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1953",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1953?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "alberto ascari",
+          "label": "Alberto Ascari",
+          "aliases": [
+            "alberto ascari",
+            "ascari"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1954",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1954?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "juan manuel fangio",
+          "label": "Juan Manuel Fangio",
+          "aliases": [
+            "juan manuel fangio",
+            "fangio"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1955",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1955?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "juan manuel fangio",
+          "label": "Juan Manuel Fangio",
+          "aliases": [
+            "juan manuel fangio",
+            "fangio"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1956",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1956?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "juan manuel fangio",
+          "label": "Juan Manuel Fangio",
+          "aliases": [
+            "juan manuel fangio",
+            "fangio"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1957",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1957?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "juan manuel fangio",
+          "label": "Juan Manuel Fangio",
+          "aliases": [
+            "juan manuel fangio",
+            "fangio"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1958",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1958?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mike hawthorn",
+          "label": "Mike Hawthorn",
+          "aliases": [
+            "mike hawthorn",
+            "hawthorn"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1959",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1959?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "jack brabham",
+          "label": "Jack Brabham",
+          "aliases": [
+            "jack brabham",
+            "brabham"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1960",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1960?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "jack brabham",
+          "label": "Jack Brabham",
+          "aliases": [
+            "jack brabham",
+            "brabham"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1961",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1961?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "phil hill",
+          "label": "Phil Hill",
+          "aliases": [
+            "phil hill"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1962",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1962?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "graham hill",
+          "label": "Graham Hill",
+          "aliases": [
+            "graham hill"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1963",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1963?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "jim clark",
+          "label": "Jim Clark",
+          "aliases": [
+            "jim clark",
+            "clark"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1964",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1964?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "john surtees",
+          "label": "John Surtees",
+          "aliases": [
+            "john surtees",
+            "surtees"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1965",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1965?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "jim clark",
+          "label": "Jim Clark",
+          "aliases": [
+            "jim clark",
+            "clark"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1966",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1966?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "jack brabham",
+          "label": "Jack Brabham",
+          "aliases": [
+            "jack brabham",
+            "brabham"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1967",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1967?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "denny hulme",
+          "label": "Denny Hulme",
+          "aliases": [
+            "denny hulme",
+            "hulme"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1968",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1968?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "graham hill",
+          "label": "Graham Hill",
+          "aliases": [
+            "graham hill"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1969",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1969?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "jackie stewart",
+          "label": "Jackie Stewart",
+          "aliases": [
+            "jackie stewart",
+            "stewart"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1970",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1970?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "jochen rindt",
+          "label": "Jochen Rindt",
+          "aliases": [
+            "jochen rindt",
+            "rindt"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1971",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1971?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "jackie stewart",
+          "label": "Jackie Stewart",
+          "aliases": [
+            "jackie stewart",
+            "stewart"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1972",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1972?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "emerson fittipaldi",
+          "label": "Emerson Fittipaldi",
+          "aliases": [
+            "emerson fittipaldi",
+            "fittipaldi"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1973",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1973?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "jackie stewart",
+          "label": "Jackie Stewart",
+          "aliases": [
+            "jackie stewart",
+            "stewart"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1974",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1974?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "emerson fittipaldi",
+          "label": "Emerson Fittipaldi",
+          "aliases": [
+            "emerson fittipaldi",
+            "fittipaldi"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1975",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1975?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "niki lauda",
+          "label": "Niki Lauda",
+          "aliases": [
+            "niki lauda",
+            "lauda"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1976",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1976?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "james hunt",
+          "label": "James Hunt",
+          "aliases": [
+            "james hunt",
+            "hunt"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1977",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1977?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "niki lauda",
+          "label": "Niki Lauda",
+          "aliases": [
+            "niki lauda",
+            "lauda"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1978",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1978?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mario andretti",
+          "label": "Mario Andretti",
+          "aliases": [
+            "mario andretti",
+            "andretti"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1979",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1979?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "jody scheckter",
+          "label": "Jody Scheckter",
+          "aliases": [
+            "jody scheckter",
+            "scheckter"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1980",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1980?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "alan jones",
+          "label": "Alan Jones",
+          "aliases": [
+            "alan jones",
+            "jones"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1981",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1981?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "nelson piquet",
+          "label": "Nelson Piquet",
+          "aliases": [
+            "nelson piquet",
+            "piquet"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1982",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1982?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "keke rosberg",
+          "label": "Keke Rosberg",
+          "aliases": [
+            "keke rosberg"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1983",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1983?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "nelson piquet",
+          "label": "Nelson Piquet",
+          "aliases": [
+            "nelson piquet",
+            "piquet"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1984",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1984?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "niki lauda",
+          "label": "Niki Lauda",
+          "aliases": [
+            "niki lauda",
+            "lauda"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1985",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1985?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "alain prost",
+          "label": "Alain Prost",
+          "aliases": [
+            "alain prost",
+            "prost"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1986",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1986?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "alain prost",
+          "label": "Alain Prost",
+          "aliases": [
+            "alain prost",
+            "prost"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1987",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1987?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "nelson piquet",
+          "label": "Nelson Piquet",
+          "aliases": [
+            "nelson piquet",
+            "piquet"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1988",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1988?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ayrton senna",
+          "label": "Ayrton Senna",
+          "aliases": [
+            "ayrton senna",
+            "senna"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1989",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1989?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "alain prost",
+          "label": "Alain Prost",
+          "aliases": [
+            "alain prost",
+            "prost"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1990",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1990?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ayrton senna",
+          "label": "Ayrton Senna",
+          "aliases": [
+            "ayrton senna",
+            "senna"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1991",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1991?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ayrton senna",
+          "label": "Ayrton Senna",
+          "aliases": [
+            "ayrton senna",
+            "senna"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1992",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1992?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "nigel mansell",
+          "label": "Nigel Mansell",
+          "aliases": [
+            "nigel mansell",
+            "mansell"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1993",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1993?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "alain prost",
+          "label": "Alain Prost",
+          "aliases": [
+            "alain prost",
+            "prost"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1994",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1994?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "michael schumacher",
+          "label": "Michael Schumacher",
+          "aliases": [
+            "michael schumacher",
+            "schumacher"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1995",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1995?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "michael schumacher",
+          "label": "Michael Schumacher",
+          "aliases": [
+            "michael schumacher",
+            "schumacher"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1996",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1996?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "damon hill",
+          "label": "Damon Hill",
+          "aliases": [
+            "damon hill"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1997",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1997?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "jacques villeneuve",
+          "label": "Jacques Villeneuve",
+          "aliases": [
+            "jacques villeneuve",
+            "villeneuve"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1998",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1998?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mika hakkinen",
+          "label": "Mika Häkkinen",
+          "aliases": [
+            "mika hakkinen",
+            "hakkinen"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-1999",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 1999?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mika hakkinen",
+          "label": "Mika Häkkinen",
+          "aliases": [
+            "mika hakkinen",
+            "hakkinen"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2000",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2000?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "michael schumacher",
+          "label": "Michael Schumacher",
+          "aliases": [
+            "michael schumacher",
+            "schumacher"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2001",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2001?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "michael schumacher",
+          "label": "Michael Schumacher",
+          "aliases": [
+            "michael schumacher",
+            "schumacher"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2002",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2002?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "michael schumacher",
+          "label": "Michael Schumacher",
+          "aliases": [
+            "michael schumacher",
+            "schumacher"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2003",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2003?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "michael schumacher",
+          "label": "Michael Schumacher",
+          "aliases": [
+            "michael schumacher",
+            "schumacher"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2004",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2004?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "michael schumacher",
+          "label": "Michael Schumacher",
+          "aliases": [
+            "michael schumacher",
+            "schumacher"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2005",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2005?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "fernando alonso",
+          "label": "Fernando Alonso",
+          "aliases": [
+            "fernando alonso",
+            "alonso"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2006",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2006?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "fernando alonso",
+          "label": "Fernando Alonso",
+          "aliases": [
+            "fernando alonso",
+            "alonso"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2007",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2007?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "kimi raikkonen",
+          "label": "Kimi Räikkönen",
+          "aliases": [
+            "kimi raikkonen",
+            "raikkonen"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2008",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2008?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2009",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2009?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "jenson button",
+          "label": "Jenson Button",
+          "aliases": [
+            "jenson button",
+            "button"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2010",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2010?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "sebastian vettel",
+          "label": "Sebastian Vettel",
+          "aliases": [
+            "sebastian vettel",
+            "vettel"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2011",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2011?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "sebastian vettel",
+          "label": "Sebastian Vettel",
+          "aliases": [
+            "sebastian vettel",
+            "vettel"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2012",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2012?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "sebastian vettel",
+          "label": "Sebastian Vettel",
+          "aliases": [
+            "sebastian vettel",
+            "vettel"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2013",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2013?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "sebastian vettel",
+          "label": "Sebastian Vettel",
+          "aliases": [
+            "sebastian vettel",
+            "vettel"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2014",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2014?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2015",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2015?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2016",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2016?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "nico rosberg",
+          "label": "Nico Rosberg",
+          "aliases": [
+            "nico rosberg"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2017",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2017?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2018",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2018?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2019",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2019?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2020",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2020?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2021",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2021?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "max verstappen",
+          "label": "Max Verstappen",
+          "aliases": [
+            "max verstappen",
+            "verstappen"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2022",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2022?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "max verstappen",
+          "label": "Max Verstappen",
+          "aliases": [
+            "max verstappen",
+            "verstappen"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2023",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2023?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "max verstappen",
+          "label": "Max Verstappen",
+          "aliases": [
+            "max verstappen",
+            "verstappen"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2024",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2024?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "max verstappen",
+          "label": "Max Verstappen",
+          "aliases": [
+            "max verstappen",
+            "verstappen"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2025",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2025?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "lando norris",
+          "label": "Lando Norris",
+          "aliases": [
+            "lando norris",
+            "norris"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "champion_year-2026",
+      "type": "champion_year",
+      "text": "Who won the drivers' championship in 2026?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "kimi antonelli",
+          "label": "Kimi Antonelli",
+          "aliases": [
+            "kimi antonelli",
+            "antonelli"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1958",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1958?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "vanwall",
+          "label": "Vanwall",
+          "aliases": [
+            "vanwall"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1959",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1959?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "cooper",
+          "label": "Cooper",
+          "aliases": [
+            "cooper"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1960",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1960?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "cooper",
+          "label": "Cooper",
+          "aliases": [
+            "cooper"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1961",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1961?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1962",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1962?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "brm",
+          "label": "BRM",
+          "aliases": [
+            "brm"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1963",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1963?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "lotus",
+          "label": "Lotus",
+          "aliases": [
+            "lotus"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1964",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1964?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1965",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1965?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "lotus",
+          "label": "Lotus",
+          "aliases": [
+            "lotus"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1966",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1966?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "brabham",
+          "label": "Brabham",
+          "aliases": [
+            "brabham"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1967",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1967?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "brabham",
+          "label": "Brabham",
+          "aliases": [
+            "brabham"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1968",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1968?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "lotus",
+          "label": "Lotus",
+          "aliases": [
+            "lotus"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1969",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1969?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "matra",
+          "label": "Matra",
+          "aliases": [
+            "matra"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1970",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1970?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "lotus",
+          "label": "Lotus",
+          "aliases": [
+            "lotus"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1971",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1971?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "tyrrell",
+          "label": "Tyrrell",
+          "aliases": [
+            "tyrrell"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1972",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1972?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "lotus",
+          "label": "Lotus",
+          "aliases": [
+            "lotus"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1973",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1973?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "lotus",
+          "label": "Lotus",
+          "aliases": [
+            "lotus"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1974",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1974?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mclaren",
+          "label": "McLaren",
+          "aliases": [
+            "mclaren"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1975",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1975?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1976",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1976?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1977",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1977?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1978",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1978?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "lotus",
+          "label": "Lotus",
+          "aliases": [
+            "lotus"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1979",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1979?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1980",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1980?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "williams",
+          "label": "Williams",
+          "aliases": [
+            "williams"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1981",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1981?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "williams",
+          "label": "Williams",
+          "aliases": [
+            "williams"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1982",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1982?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1983",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1983?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1984",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1984?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mclaren",
+          "label": "McLaren",
+          "aliases": [
+            "mclaren"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1985",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1985?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mclaren",
+          "label": "McLaren",
+          "aliases": [
+            "mclaren"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1986",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1986?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "williams",
+          "label": "Williams",
+          "aliases": [
+            "williams"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1987",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1987?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "williams",
+          "label": "Williams",
+          "aliases": [
+            "williams"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1988",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1988?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mclaren",
+          "label": "McLaren",
+          "aliases": [
+            "mclaren"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1989",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1989?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mclaren",
+          "label": "McLaren",
+          "aliases": [
+            "mclaren"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1990",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1990?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mclaren",
+          "label": "McLaren",
+          "aliases": [
+            "mclaren"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1991",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1991?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mclaren",
+          "label": "McLaren",
+          "aliases": [
+            "mclaren"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1992",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1992?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "williams",
+          "label": "Williams",
+          "aliases": [
+            "williams"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1993",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1993?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "williams",
+          "label": "Williams",
+          "aliases": [
+            "williams"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1994",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1994?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "williams",
+          "label": "Williams",
+          "aliases": [
+            "williams"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1995",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1995?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "benetton",
+          "label": "Benetton",
+          "aliases": [
+            "benetton"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1996",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1996?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "williams",
+          "label": "Williams",
+          "aliases": [
+            "williams"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1997",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1997?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "williams",
+          "label": "Williams",
+          "aliases": [
+            "williams"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1998",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1998?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mclaren",
+          "label": "McLaren",
+          "aliases": [
+            "mclaren"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-1999",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 1999?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2000",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2000?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2001",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2001?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2002",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2002?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2003",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2003?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2004",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2004?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2005",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2005?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "renault",
+          "label": "Renault",
+          "aliases": [
+            "renault"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2006",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2006?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "renault",
+          "label": "Renault",
+          "aliases": [
+            "renault"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2007",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2007?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2008",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2008?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "ferrari",
+          "label": "Ferrari",
+          "aliases": [
+            "ferrari"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2009",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2009?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "brawn",
+          "label": "Brawn",
+          "aliases": [
+            "brawn"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2010",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2010?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "red bull",
+          "label": "Red Bull",
+          "aliases": [
+            "red bull"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2011",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2011?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "red bull",
+          "label": "Red Bull",
+          "aliases": [
+            "red bull"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2012",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2012?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "red bull",
+          "label": "Red Bull",
+          "aliases": [
+            "red bull"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2013",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2013?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "red bull",
+          "label": "Red Bull",
+          "aliases": [
+            "red bull"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2014",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2014?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mercedes",
+          "label": "Mercedes",
+          "aliases": [
+            "mercedes"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2015",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2015?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mercedes",
+          "label": "Mercedes",
+          "aliases": [
+            "mercedes"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2016",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2016?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mercedes",
+          "label": "Mercedes",
+          "aliases": [
+            "mercedes"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2017",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2017?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mercedes",
+          "label": "Mercedes",
+          "aliases": [
+            "mercedes"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2018",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2018?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mercedes",
+          "label": "Mercedes",
+          "aliases": [
+            "mercedes"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2019",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2019?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mercedes",
+          "label": "Mercedes",
+          "aliases": [
+            "mercedes"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2020",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2020?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mercedes",
+          "label": "Mercedes",
+          "aliases": [
+            "mercedes"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2021",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2021?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mercedes",
+          "label": "Mercedes",
+          "aliases": [
+            "mercedes"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2022",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2022?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "red bull",
+          "label": "Red Bull",
+          "aliases": [
+            "red bull"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2023",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2023?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "red bull",
+          "label": "Red Bull",
+          "aliases": [
+            "red bull"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2024",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2024?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mclaren",
+          "label": "McLaren",
+          "aliases": [
+            "mclaren"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2025",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2025?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mclaren",
+          "label": "McLaren",
+          "aliases": [
+            "mclaren"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "constructor_year-2026",
+      "type": "constructor_year",
+      "text": "Which team won the constructors' championship in 2026?",
+      "single": true,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "mercedes",
+          "label": "Mercedes",
+          "aliases": [
+            "mercedes"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "multi_title_driver-2",
+      "type": "multi_title_driver",
+      "text": "Name a driver who won the drivers' championship at least 2 times.",
+      "single": false,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "juan manuel fangio",
+          "label": "Juan Manuel Fangio",
+          "aliases": [
+            "juan manuel fangio",
+            "fangio"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "alberto ascari",
+          "label": "Alberto Ascari",
+          "aliases": [
+            "alberto ascari",
+            "ascari"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "jack brabham",
+          "label": "Jack Brabham",
+          "aliases": [
+            "jack brabham",
+            "brabham"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "graham hill",
+          "label": "Graham Hill",
+          "aliases": [
+            "graham hill"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "jim clark",
+          "label": "Jim Clark",
+          "aliases": [
+            "jim clark",
+            "clark"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "jackie stewart",
+          "label": "Jackie Stewart",
+          "aliases": [
+            "jackie stewart",
+            "stewart"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "emerson fittipaldi",
+          "label": "Emerson Fittipaldi",
+          "aliases": [
+            "emerson fittipaldi",
+            "fittipaldi"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "niki lauda",
+          "label": "Niki Lauda",
+          "aliases": [
+            "niki lauda",
+            "lauda"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "nelson piquet",
+          "label": "Nelson Piquet",
+          "aliases": [
+            "nelson piquet",
+            "piquet"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "alain prost",
+          "label": "Alain Prost",
+          "aliases": [
+            "alain prost",
+            "prost"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "ayrton senna",
+          "label": "Ayrton Senna",
+          "aliases": [
+            "ayrton senna",
+            "senna"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "michael schumacher",
+          "label": "Michael Schumacher",
+          "aliases": [
+            "michael schumacher",
+            "schumacher"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "mika hakkinen",
+          "label": "Mika Häkkinen",
+          "aliases": [
+            "mika hakkinen",
+            "hakkinen"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "fernando alonso",
+          "label": "Fernando Alonso",
+          "aliases": [
+            "fernando alonso",
+            "alonso"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "sebastian vettel",
+          "label": "Sebastian Vettel",
+          "aliases": [
+            "sebastian vettel",
+            "vettel"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "max verstappen",
+          "label": "Max Verstappen",
+          "aliases": [
+            "max verstappen",
+            "verstappen"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "multi_title_driver-3",
+      "type": "multi_title_driver",
+      "text": "Name a driver who won the drivers' championship at least 3 times.",
+      "single": false,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "juan manuel fangio",
+          "label": "Juan Manuel Fangio",
+          "aliases": [
+            "juan manuel fangio",
+            "fangio"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "jack brabham",
+          "label": "Jack Brabham",
+          "aliases": [
+            "jack brabham",
+            "brabham"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "jackie stewart",
+          "label": "Jackie Stewart",
+          "aliases": [
+            "jackie stewart",
+            "stewart"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "niki lauda",
+          "label": "Niki Lauda",
+          "aliases": [
+            "niki lauda",
+            "lauda"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "nelson piquet",
+          "label": "Nelson Piquet",
+          "aliases": [
+            "nelson piquet",
+            "piquet"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "alain prost",
+          "label": "Alain Prost",
+          "aliases": [
+            "alain prost",
+            "prost"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "ayrton senna",
+          "label": "Ayrton Senna",
+          "aliases": [
+            "ayrton senna",
+            "senna"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "michael schumacher",
+          "label": "Michael Schumacher",
+          "aliases": [
+            "michael schumacher",
+            "schumacher"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "sebastian vettel",
+          "label": "Sebastian Vettel",
+          "aliases": [
+            "sebastian vettel",
+            "vettel"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "max verstappen",
+          "label": "Max Verstappen",
+          "aliases": [
+            "max verstappen",
+            "verstappen"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "multi_title_driver-5",
+      "type": "multi_title_driver",
+      "text": "Name a driver who won the drivers' championship at least 5 times.",
+      "single": false,
+      "source": "World Champions table",
+      "answers": [
+        {
+          "key": "juan manuel fangio",
+          "label": "Juan Manuel Fangio",
+          "aliases": [
+            "juan manuel fangio",
+            "fangio"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "michael schumacher",
+          "label": "Michael Schumacher",
+          "aliases": [
+            "michael schumacher",
+            "schumacher"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "id": "team_2026_driver-Mercedes",
+      "type": "team_2026_driver",
+      "text": "Name a driver who raced for Mercedes in 2026.",
+      "single": false,
+      "source": "Driver reference table",
+      "answers": [
+        {
+          "key": "kimi antonelli",
+          "label": "Kimi Antonelli",
+          "aliases": [
+            "kimi antonelli",
+            "antonelli"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "george russell",
+          "label": "George Russell",
+          "aliases": [
+            "george russell",
+            "russell"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "team_2026_driver-Red Bull",
+      "type": "team_2026_driver",
+      "text": "Name a driver who raced for Red Bull in 2026.",
+      "single": false,
+      "source": "Driver reference table",
+      "answers": [
+        {
+          "key": "max verstappen",
+          "label": "Max Verstappen",
+          "aliases": [
+            "max verstappen",
+            "verstappen"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "isack hadjar",
+          "label": "Isack Hadjar",
+          "aliases": [
+            "isack hadjar",
+            "hadjar"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "team_2026_driver-McLaren",
+      "type": "team_2026_driver",
+      "text": "Name a driver who raced for McLaren in 2026.",
+      "single": false,
+      "source": "Driver reference table",
+      "answers": [
+        {
+          "key": "lando norris",
+          "label": "Lando Norris",
+          "aliases": [
+            "lando norris",
+            "norris"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "oscar piastri",
+          "label": "Oscar Piastri",
+          "aliases": [
+            "oscar piastri",
+            "piastri"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "team_2026_driver-Ferrari",
+      "type": "team_2026_driver",
+      "text": "Name a driver who raced for Ferrari in 2026.",
+      "single": false,
+      "source": "Driver reference table",
+      "answers": [
+        {
+          "key": "charles leclerc",
+          "label": "Charles Leclerc",
+          "aliases": [
+            "charles leclerc",
+            "leclerc"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "team_2026_driver-Racing Bulls",
+      "type": "team_2026_driver",
+      "text": "Name a driver who raced for Racing Bulls in 2026.",
+      "single": false,
+      "source": "Driver reference table",
+      "answers": [
+        {
+          "key": "liam lawson",
+          "label": "Liam Lawson",
+          "aliases": [
+            "liam lawson",
+            "lawson"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "arvid lindblad",
+          "label": "Arvid Lindblad",
+          "aliases": [
+            "arvid lindblad",
+            "lindblad"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "team_2026_driver-Alpine",
+      "type": "team_2026_driver",
+      "text": "Name a driver who raced for Alpine in 2026.",
+      "single": false,
+      "source": "Driver reference table",
+      "answers": [
+        {
+          "key": "pierre gasly",
+          "label": "Pierre Gasly",
+          "aliases": [
+            "pierre gasly",
+            "gasly"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "franco colapinto",
+          "label": "Franco Colapinto",
+          "aliases": [
+            "franco colapinto",
+            "colapinto"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "team_2026_driver-Haas",
+      "type": "team_2026_driver",
+      "text": "Name a driver who raced for Haas in 2026.",
+      "single": false,
+      "source": "Driver reference table",
+      "answers": [
+        {
+          "key": "oliver bearman",
+          "label": "Oliver Bearman",
+          "aliases": [
+            "oliver bearman",
+            "bearman"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "esteban ocon",
+          "label": "Esteban Ocon",
+          "aliases": [
+            "esteban ocon",
+            "ocon"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "team_2026_driver-Audi",
+      "type": "team_2026_driver",
+      "text": "Name a driver who raced for Audi in 2026.",
+      "single": false,
+      "source": "Driver reference table",
+      "answers": [
+        {
+          "key": "gabriel bortoleto",
+          "label": "Gabriel Bortoleto",
+          "aliases": [
+            "gabriel bortoleto",
+            "bortoleto"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "nico hulkenberg",
+          "label": "Nico Hülkenberg",
+          "aliases": [
+            "nico hulkenberg",
+            "hulkenberg"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "team_2026_driver-Williams",
+      "type": "team_2026_driver",
+      "text": "Name a driver who raced for Williams in 2026.",
+      "single": false,
+      "source": "Driver reference table",
+      "answers": [
+        {
+          "key": "alex albon",
+          "label": "Alex Albon",
+          "aliases": [
+            "alex albon",
+            "albon"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "carlos sainz",
+          "label": "Carlos Sainz",
+          "aliases": [
+            "carlos sainz",
+            "sainz"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "team_2026_driver-Aston Martin",
+      "type": "team_2026_driver",
+      "text": "Name a driver who raced for Aston Martin in 2026.",
+      "single": false,
+      "source": "Driver reference table",
+      "answers": [
+        {
+          "key": "fernando alonso",
+          "label": "Fernando Alonso",
+          "aliases": [
+            "fernando alonso",
+            "alonso"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "lance stroll",
+          "label": "Lance Stroll",
+          "aliases": [
+            "lance stroll",
+            "stroll"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "team_2026_driver-Cadillac",
+      "type": "team_2026_driver",
+      "text": "Name a driver who raced for Cadillac in 2026.",
+      "single": false,
+      "source": "Driver reference table",
+      "answers": [
+        {
+          "key": "sergio perez",
+          "label": "Sergio Pérez",
+          "aliases": [
+            "sergio perez",
+            "perez"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "valtteri bottas",
+          "label": "Valtteri Bottas",
+          "aliases": [
+            "valtteri bottas",
+            "bottas"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "standings_2026_top10",
+      "type": "standings_2026_top10",
+      "text": "Name a driver who finished in the top 10 of the 2026 drivers' standings.",
+      "single": false,
+      "source": "Final Drivers' Championship table",
+      "answers": [
+        {
+          "key": "kimi antonelli",
+          "label": "Kimi Antonelli",
+          "aliases": [
+            "kimi antonelli",
+            "antonelli"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "max verstappen",
+          "label": "Max Verstappen",
+          "aliases": [
+            "max verstappen",
+            "verstappen"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "george russell",
+          "label": "George Russell",
+          "aliases": [
+            "george russell",
+            "russell"
+          ],
+          "tier": 1
+        },
+        {
+          "key": "lando norris",
+          "label": "Lando Norris",
+          "aliases": [
+            "lando norris",
+            "norris"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "lewis hamilton",
+          "label": "Lewis Hamilton",
+          "aliases": [
+            "lewis hamilton",
+            "hamilton"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "charles leclerc",
+          "label": "Charles Leclerc",
+          "aliases": [
+            "charles leclerc",
+            "leclerc"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "oscar piastri",
+          "label": "Oscar Piastri",
+          "aliases": [
+            "oscar piastri",
+            "piastri"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "isack hadjar",
+          "label": "Isack Hadjar",
+          "aliases": [
+            "isack hadjar",
+            "hadjar"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "liam lawson",
+          "label": "Liam Lawson",
+          "aliases": [
+            "liam lawson",
+            "lawson"
+          ],
+          "tier": 3
+        },
+        {
+          "key": "pierre gasly",
+          "label": "Pierre Gasly",
+          "aliases": [
+            "pierre gasly",
+            "gasly"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "circuit_host_2026",
+      "type": "circuit_host_2026",
+      "text": "Name a circuit that hosted a round of the 2026 season.",
+      "single": false,
+      "source": "Every Grand Prix of 2026 table",
+      "answers": [
+        {
+          "key": "albert park melbourne",
+          "label": "Albert Park, Melbourne",
+          "aliases": [
+            "albert park melbourne",
+            "albert park",
+            "melbourne",
+            "australia"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "shanghai",
+          "label": "Shanghai",
+          "aliases": [
+            "shanghai",
+            "china"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "suzuka",
+          "label": "Suzuka",
+          "aliases": [
+            "suzuka",
+            "japan"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "miami international autodrome",
+          "label": "Miami International Autodrome",
+          "aliases": [
+            "miami international autodrome"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "circuit gilles villeneuve",
+          "label": "Circuit Gilles Villeneuve",
+          "aliases": [
+            "circuit gilles villeneuve",
+            "gilles villeneuve",
+            "montreal",
+            "canada"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "circuit de monaco",
+          "label": "Circuit de Monaco",
+          "aliases": [
+            "circuit de monaco",
+            "monaco"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "montmelo",
+          "label": "Montmeló",
+          "aliases": [
+            "montmelo"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "red bull ring",
+          "label": "Red Bull Ring",
+          "aliases": [
+            "red bull ring",
+            "austria",
+            "spielberg"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "silverstone",
+          "label": "Silverstone",
+          "aliases": [
+            "silverstone",
+            "britain"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "spa francorchamps",
+          "label": "Spa-Francorchamps",
+          "aliases": [
+            "spa francorchamps",
+            "spa",
+            "belgium"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "hungaroring",
+          "label": "Hungaroring",
+          "aliases": [
+            "hungaroring",
+            "hungary",
+            "budapest"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "zandvoort",
+          "label": "Zandvoort",
+          "aliases": [
+            "zandvoort",
+            "netherlands"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "monza",
+          "label": "Monza",
+          "aliases": [
+            "monza",
+            "italy"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "madring madrid",
+          "label": "Madring, Madrid",
+          "aliases": [
+            "madring madrid",
+            "madring",
+            "madrid"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "baku",
+          "label": "Baku",
+          "aliases": [
+            "baku",
+            "azerbaijan"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "sepang",
+          "label": "Sepang",
+          "aliases": [
+            "sepang",
+            "malaysia"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "marina bay",
+          "label": "Marina Bay",
+          "aliases": [
+            "marina bay",
+            "singapore"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "cota austin",
+          "label": "COTA, Austin",
+          "aliases": [
+            "cota austin",
+            "cota",
+            "austin",
+            "united states",
+            "usa"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "hermanos rodriguez",
+          "label": "Hermanos Rodríguez",
+          "aliases": [
+            "hermanos rodriguez",
+            "mexico city",
+            "mexico"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "interlagos",
+          "label": "Interlagos",
+          "aliases": [
+            "interlagos",
+            "sao paulo",
+            "brazil"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "las vegas strip",
+          "label": "Las Vegas Strip",
+          "aliases": [
+            "las vegas strip",
+            "vegas"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "lusail",
+          "label": "Lusail",
+          "aliases": [
+            "lusail",
+            "qatar"
+          ],
+          "tier": 2
+        },
+        {
+          "key": "yas marina",
+          "label": "Yas Marina",
+          "aliases": [
+            "yas marina",
+            "abu dhabi"
+          ],
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "id": "rule_2027-race-distance",
+      "type": "rule_2027_number",
+      "text": "What is the 2027 race distance in km?",
+      "single": true,
+      "source": "Approved 2027 changes table",
+      "answers": [
+        {
+          "key": "290",
+          "label": "290 km",
+          "aliases": [
+            "290",
+            "290 km"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "rule_2027-ice-power",
+      "type": "rule_2027_number",
+      "text": "What is the maximum ICE power allowed in 2027, in kW?",
+      "single": true,
+      "source": "Approved 2027 changes table",
+      "answers": [
+        {
+          "key": "420",
+          "label": "420 kW",
+          "aliases": [
+            "420",
+            "420 kw"
+          ],
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "rule_2027-testing-days",
+      "type": "rule_2027_number",
+      "text": "How many days of pre-season testing does 2027 allow?",
+      "single": true,
+      "source": "Approved 2027 changes table",
+      "answers": [
+        {
+          "key": "4",
+          "label": "4 days",
+          "aliases": [
+            "4",
+            "4 days",
+            "four"
+          ],
+          "tier": 3
+        }
+      ]
+    }
+  ]
+}

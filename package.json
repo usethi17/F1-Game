@@ -1,0 +1,15 @@
+{
+  "name": "f1-quiz",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:bank": "node --experimental-strip-types scripts/build-bank.ts ../data/kb_tables.json src/data/bank.json",
+    "test": "node --test --experimental-strip-types tests/*.test.ts"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^6.0.0",
+    "@fontsource/jetbrains-mono": "^6.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
+  }
+}
