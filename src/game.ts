@@ -29,12 +29,22 @@ export class DailyGame {
 
   // entries and questionStartedAt come from storage when a round is resumed,
   // so refreshing the page cannot reset the timer or replay a question.
-  constructor(prompts: Prompt[], questionStartedAt: number, entries: Entry[] = []) {
+  // questionStartedAt is null until the player presses Start. The clock does not run before that.
+  constructor(prompts: Prompt[], questionStartedAt: number | null, entries: Entry[] = []) {
     if (prompts.length !== QUESTIONS) throw new Error(`expected ${QUESTIONS} prompts`);
     this.prompts = prompts;
     this.entries = [...entries];
     this.timer = new Countdown(SECONDS_PER_QUESTION * 1000);
-    this.timer.start(questionStartedAt);
+    if (questionStartedAt !== null) this.timer.start(questionStartedAt);
+  }
+
+  get started(): boolean {
+    return this.timer.startedAt !== null;
+  }
+
+  start(now: number): void {
+    if (this.started) return;
+    this.timer.start(now);
   }
 
   get index(): number {

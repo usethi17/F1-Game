@@ -45,7 +45,7 @@ if (import.meta.env.DEV && new URLSearchParams(location.search).get('seed') === 
 }
 
 const saved = loadDaily(kv, today);
-const game = new DailyGame(prompts, saved?.questionStartedAt ?? Date.now(), saved?.entries ?? []);
+const game = new DailyGame(prompts, saved?.questionStartedAt ?? null, saved?.entries ?? []);
 let busy = false;
 
 app.innerHTML = `
@@ -54,7 +54,14 @@ app.innerHTML = `
     <div class="meta"><div id="date">${today}</div><div>Next set in <span id="countdown">--:--:--</span></div></div>
   </header>
 
-  <section id="play">
+  <section id="start">
+    <p class="kicker">Daily set · ${QUESTIONS} questions · one answer each</p>
+    <h1 class="start-title">Seven laps.<br/>One chance each.</h1>
+    <p class="start-copy">Each question has 25 seconds. Answers lock the moment you submit. Results come after question seven.</p>
+    <button type="button" id="start-btn" class="start-btn">Start</button>
+  </section>
+
+  <section id="play" hidden>
     <div class="qnum"><span id="qnum">01</span><span class="of"> / 07</span></div>
     <div class="segments" id="segments">${'<span></span>'.repeat(QUESTIONS)}</div>
     <div class="track"><svg id="track" viewBox="0 0 380 220" role="img" aria-label="Lap progress: seven checkpoints"></svg></div>
@@ -163,6 +170,10 @@ $('guess-form').addEventListener('submit', (e) => {
 
 function tick(): void {
   const now = Date.now();
+  if (!game.started) {
+    $('countdown').textContent = '--:--:--';
+    return;
+  }
   if (challengeDate(now) !== today) {
     location.reload();
     return;
@@ -276,13 +287,26 @@ setInterval(tick, 250);
 tick();
 
 // Resume: a finished round shows its results at once. A round in progress continues where it stopped.
+// A new visitor sees the start screen first, and the clock starts only on Start.
 if (game.finished) {
+  $('start').hidden = true;
   $('play').hidden = true;
   void renderResults(false);
   $('results').hidden = false;
   track.updateCheckpoints(CHECKPOINTS);
   track.place(1);
-} else {
+} else if (game.started) {
+  $('start').hidden = true;
   renderQuestion(false);
-  persist();
+} else {
+  $('start').hidden = false;
 }
+
+$('start-btn').addEventListener('click', () => {
+  game.start(Date.now());
+  persist();
+  $('start').hidden = true;
+  $('play').hidden = false;
+  renderQuestion(false);
+  tick();
+});
