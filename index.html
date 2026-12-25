@@ -5,9 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0b0b0d" />
     <title>Apex Seven</title>
+    <!-- Inline fallback: if the bundle fails to load or run, the page still shows readable text and the error. -->
+    <style>
+      html, body { margin: 0; background: #0b0b0d; color: #f4f4f2; font: 14px/1.5 ui-monospace, Menlo, monospace; }
+      #boot { padding: 28px 20px; }
+      #boot code { color: #e10600; white-space: pre-wrap; word-break: break-word; }
+    </style>
+    <script>
+      window.addEventListener('error', function (e) {
+        var el = document.getElementById('boot');
+        if (el) el.innerHTML = '<p>Apex Seven could not start.</p><code>' + (e.message || 'unknown error') + '</code>';
+      });
+    </script>
   </head>
   <body>
-    <div id="app" class="board"><p class="loading">Loading Apex Seven…</p><noscript>Apex Seven needs JavaScript to run.</noscript></div>
+    <div id="app" class="board"><div id="boot"><p>Loading Apex Seven…</p><noscript>Apex Seven needs JavaScript to run.</noscript></div></div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
