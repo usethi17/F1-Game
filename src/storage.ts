@@ -24,7 +24,10 @@ export function loadDaily(kv: KeyValue, date: string): DailyRecord | null {
   const raw = kv.getItem(keyFor(date));
   if (!raw) return null;
   try {
-    return JSON.parse(raw) as DailyRecord;
+    const rec = JSON.parse(raw) as Partial<DailyRecord>;
+    // Records saved by an older build have a different shape. Ignore them instead of crashing.
+    if (!rec || !Array.isArray(rec.entries) || typeof rec.finished !== 'boolean') return null;
+    return rec as DailyRecord;
   } catch {
     return null;
   }

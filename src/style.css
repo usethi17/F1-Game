@@ -80,3 +80,4 @@ button, input { font: inherit; }
 .start-copy { color: var(--muted); font-size: 13px; line-height: 1.6; margin: 18px 0 0; max-width: 34ch; }
 .start-btn { margin-top: 32px; align-self: flex-start; background: var(--red); color: #fff; border: 0; padding: 18px 44px; font: 700 26px 'Barlow Condensed', sans-serif; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; }
 .start-btn:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
+.loading { color: var(--muted); font: 500 13px 'JetBrains Mono', monospace; margin: 40px 0 0; }

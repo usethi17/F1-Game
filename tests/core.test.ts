@@ -100,3 +100,11 @@ test('streak counts finished days and tolerates an unfinished today', () => {
   assert.equal(streak('2026-12-26', (d) => done.has(d)), 3);
   assert.equal(streak('2026-12-27', (d) => done.has(d)), 0);
 });
+
+test('loadDaily ignores records saved in an older shape', () => {
+  const kv = new MemoryKV();
+  kv.setItem('f1quiz:daily:2026-12-24', JSON.stringify({ date: '2026-12-24', points: 9, found: {}, finished: true }));
+  assert.equal(loadDaily(kv, '2026-12-24'), null);
+  kv.setItem('f1quiz:daily:2026-12-23', 'not json');
+  assert.equal(loadDaily(kv, '2026-12-23'), null);
+});
