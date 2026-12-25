@@ -16,10 +16,11 @@ const app = document.getElementById('app')!;
 const $ = (id: string) => document.getElementById(id)!;
 const pad = (n: number) => String(n).padStart(2, '0');
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+// Racing tier names: rarer answers earn more points, and the timing-screen colours mark them.
 const RARITY: Record<Tier, { label: string; cls: string }> = {
-  1: { label: 'Common', cls: 'r-common' },
-  2: { label: 'Uncommon', cls: 'r-uncommon' },
-  3: { label: 'Rare', cls: 'r-rare' },
+  1: { label: 'Points finish', cls: 'r-common' },
+  2: { label: 'Overtake', cls: 'r-uncommon' },
+  3: { label: 'Fastest lap', cls: 'r-rare' },
 };
 const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const wait = (ms: number) => new Promise((r) => setTimeout(r, reduced() ? 0 : ms));
@@ -83,7 +84,7 @@ app.innerHTML = `
       <div>Best<b id="s-best">0</b></div>
     </div>
     <table class="tower">
-      <thead><tr><th>#</th><th>Your answer</th><th>Rarity</th><th class="pts">Pts</th></tr></thead>
+      <thead><tr><th>#</th><th>Your answer</th><th>Tier</th><th class="pts">Pts</th></tr></thead>
       <tbody id="tower"></tbody>
     </table>
     <div class="stats"><span>Rarity: <span id="rb"></span></span><span>Played <span id="played">0</span> days</span></div>
